@@ -1,0 +1,317 @@
+// ============================================================================
+// JalNetra (WaterWatch Intelligence) — Production DAX Measure Library
+// Import into Power BI Desktop via Tabular Editor or copy into a "_Measures" table.
+// Matches exact Star-Schema CSV tables exported in powerbi/data/.
+// ============================================================================
+
+// ----------------------------------------------------------------------------
+// 01. Core Water Balance (IWA Standard)
+// ----------------------------------------------------------------------------
+
+System Input (ML) =
+SUM ( fact_monthly_water_balance[system_input_ml] )
+
+Billed Authorized (ML) =
+SUM ( fact_monthly_water_balance[billed_authorized_ml] )
+
+Unbilled Authorized (ML) =
+SUM ( fact_monthly_water_balance[unbilled_authorized_ml] )
+
+Apparent Commercial Loss (ML) =
+SUM ( fact_monthly_water_balance[apparent_loss_ml] )
+
+Real Physical Loss (ML) =
+SUM ( fact_monthly_water_balance[real_physical_loss_ml] )
+
+NRW Volume (ML) =
+[System Input (ML)] - [Billed Authorized (ML)]
+
+NRW % =
+DIVIDE ( [NRW Volume (ML)], [System Input (ML)], 0 )
+
+Target NRW % =
+AVERAGE ( dim_dma[target_nrw_pct] ) / 100
+
+NRW Gap vs Target (pp) =
+( [NRW %] - [Target NRW %] ) * 100
+
+Real Loss Share of NRW % =
+DIVIDE ( [Real Physical Loss (ML)], [NRW Volume (ML)], 0 )
+
+Apparent Loss Share of NRW % =
+DIVIDE ( [Apparent Commercial Loss (ML)], [NRW Volume (ML)], 0 )
+
+// ----------------------------------------------------------------------------
+// 02. Ghost Loss & Economic / Carbon Impact
+// ----------------------------------------------------------------------------
+
+Daily Ghost Leak (kL/day) =
+VAR MaxDate = MAX ( fact_daily_dma[date_key] )
+RETURN
+    CALCULATE (
+        SUM ( fact_daily_dma[est_daily_leak_kl] ),
+        fact_daily_dma[date_key] = MaxDate
+    )
+
+Daily Ghost Leak (MLD) =
+[Daily Ghost Leak (kL/day)] / 1000
+
+Total Period Excess Loss (ML) =
+SUM ( fact_daily_dma[est_daily_leak_kl] ) / 1000
+
+NRW Revenue Loss (INR Lakhs) =
+SUM ( fact_monthly_water_balance[total_nrw_rev_loss_inr] ) / 100000
+
+Physical Loss Production Cost (INR Lakhs) =
+SUM ( fact_monthly_water_balance[real_loss_prod_cost_inr] ) / 100000
+
+Annualized Ghost Loss Cost (INR Cr) =
+( [Daily Ghost Leak (kL/day)] * 18.0 * 365 ) / 10000000
+
+Annualized Revenue at Risk (INR Cr) =
+( [Daily Ghost Leak (kL/day)] * 28.5 * 365 ) / 10000000
+
+Wasted Pump Energy (kWh/day) =
+[Daily Ghost Leak (kL/day)] * 0.42
+
+Annual Wasted CO2 (Tonnes) =
+( [Wasted Pump Energy (kWh/day)] * 0.71 * 365 ) / 1000
+
+Stuck Meters Total =
+SUM ( fact_monthly_water_balance[stuck_meters_count] )
+
+Tampered Meters Total =
+SUM ( fact_monthly_water_balance[tampered_meters_count] )
+
+// ----------------------------------------------------------------------------
+// 03. MNF Anomaly Detection
+// ----------------------------------------------------------------------------
+
+Avg MNF (LPH) =
+AVERAGE ( fact_daily_dma[mnf_lph] )
+
+Baseline MNF (LPH) =
+AVERAGE ( fact_daily_dma[baseline_mnf_lph] )
+
+MNF Rolling 14d Avg (LPH) =
+AVERAGE ( fact_daily_dma[roll14_mnf_avg] )
+
+MNF % Above Baseline =
+DIVIDE ( [Avg MNF (LPH)] - [Baseline MNF (LPH)], [Baseline MNF (LPH)], 0 )
+
+Active Critical or High DMAs =
+VAR MaxDate = MAX ( fact_daily_dma[date_key] )
+RETURN
+    CALCULATE (
+        DISTINCTCOUNT ( fact_daily_dma[dma_id] ),
+        fact_daily_dma[date_key] = MaxDate,
+        fact_daily_dma[severity_level] IN { "CRITICAL", "HIGH" }
+    )
+
+Silent Leaks Detected =
+VAR MaxDate = MAX ( fact_daily_dma[date_key] )
+RETURN
+    CALCULATE (
+        DISTINCTCOUNT ( fact_daily_dma[dma_id] ),
+        fact_daily_dma[date_key] = MaxDate,
+        fact_daily_dma[anomaly_type] IN { "SILENT_LEAK", "BURST_RISK", "EMERGING_LEAK" }
+    )
+
+Illegal Taps Flagged =
+VAR MaxDate = MAX ( fact_daily_dma[date_key] )
+RETURN
+    CALCULATE (
+        DISTINCTCOUNT ( fact_daily_dma[dma_id] ),
+        fact_daily_dma[date_key] = MaxDate,
+        fact_daily_dma[anomaly_type] = "ILLEGAL_TAP"
+    )
+
+Meter Drift Alerts =
+VAR MaxDate = MAX ( fact_daily_dma[date_key] )
+RETURN
+    CALCULATE (
+        DISTINCTCOUNT ( fact_daily_dma[dma_id] ),
+        fact_daily_dma[date_key] = MaxDate,
+        fact_daily_dma[anomaly_type] = "METER_DRIFT"
+    )
+
+// ----------------------------------------------------------------------------
+// 04. Time Intelligence
+// ----------------------------------------------------------------------------
+
+MNF 7-Day Moving Avg =
+VAR CurrentDt = MAX ( dim_date[date_key] )
+RETURN
+    CALCULATE (
+        AVERAGE ( fact_daily_dma[mnf_lph] ),
+        DATESINPERIOD ( dim_date[date_key], CurrentDt, -7, DAY )
+    )
+
+NRW % Previous Month =
+CALCULATE (
+    [NRW %],
+    DATEADD ( dim_date[date_key], -1, MONTH )
+)
+
+NRW MoM Change (pp) =
+VAR Curr = [NRW %]
+VAR Prev = [NRW % Previous Month]
+RETURN
+    IF ( NOT ISBLANK ( Prev ), ( Curr - Prev ) * 100, BLANK () )
+
+Cumulative Daily Leak Loss (kL) =
+CALCULATE (
+    SUM ( fact_daily_dma[est_daily_leak_kl] ),
+    FILTER (
+        ALLSELECTED ( dim_date[date_key] ),
+        dim_date[date_key] <= MAX ( dim_date[date_key] )
+    )
+)
+
+// ----------------------------------------------------------------------------
+// 05. Repair ROI & Phantom / Failed-Fix Audit
+// ----------------------------------------------------------------------------
+
+Total Closed Work Orders =
+CALCULATE (
+    COUNTROWS ( fact_repairs ),
+    fact_repairs[contractor_status] = "CLOSED"
+)
+
+Verified Effective Fixes =
+CALCULATE (
+    COUNTROWS ( fact_repairs ),
+    fact_repairs[audit_verdict] = "VERIFIED_EFFECTIVE"
+)
+
+Phantom or Failed Fixes =
+CALCULATE (
+    COUNTROWS ( fact_repairs ),
+    fact_repairs[audit_verdict] = "PHANTOM_OR_FAILED_FIX"
+)
+
+Wasted Spend on Failed Fixes (INR) =
+CALCULATE (
+    SUM ( fact_repairs[repair_cost_inr] ),
+    fact_repairs[audit_verdict] = "PHANTOM_OR_FAILED_FIX"
+)
+
+Verified Water Saved (kL/day) =
+CALCULATE (
+    SUM ( fact_repairs[verified_saved_kl_per_day] ),
+    fact_repairs[audit_verdict] IN { "VERIFIED_EFFECTIVE", "PARTIAL_FIX" }
+)
+
+Contractor Fix Success Rate % =
+DIVIDE (
+    [Verified Effective Fixes],
+    [Verified Effective Fixes] + [Phantom or Failed Fixes] +
+        CALCULATE ( COUNTROWS ( fact_repairs ), fact_repairs[audit_verdict] = "PARTIAL_FIX" ),
+    0
+)
+
+Repair Liters Saved per INR =
+DIVIDE (
+    SUM ( fact_repairs[verified_saved_kl_per_day] ) * 1000,
+    SUM ( fact_repairs[repair_cost_inr] ),
+    0
+)
+
+// ----------------------------------------------------------------------------
+// 06. Health, Contamination & AI Complaint Intelligence
+// ----------------------------------------------------------------------------
+
+Total Citizen Complaints =
+COUNTROWS ( fact_complaints )
+
+Open Contamination Alerts =
+CALCULATE (
+    COUNTROWS ( fact_complaints ),
+    fact_complaints[contamination_flag] = 1
+)
+
+Avg AI Extraction Confidence % =
+AVERAGE ( fact_complaints[ai_confidence] )
+
+Critical Sewage Ingress Events =
+CALCULATE (
+    COUNTROWS ( fact_water_quality ),
+    fact_water_quality[ingress_risk_level] = "CRITICAL_INGRESS_RISK"
+)
+
+Avg Residual Chlorine (mg/L) =
+AVERAGE ( fact_water_quality[residual_chlorine_mg_l] )
+
+// ----------------------------------------------------------------------------
+// 07. What-If Repair Budget Recovery Simulator
+//    (Create a Power BI Numeric Range Parameter named 'Repair Budget Lakhs':
+//     Min = 1, Max = 15, Increment = 0.5, Default = 5)
+// ----------------------------------------------------------------------------
+
+Selected Budget (INR) =
+SELECTEDVALUE ( 'Repair Budget Lakhs'[Repair Budget Lakhs], 5 ) * 100000
+
+DMA Within Budget Flag =
+VAR Budget = [Selected Budget (INR)]
+VAR CurrentRank = MAX ( fact_dispatch_priority[dispatch_rank] )
+VAR CumCost =
+    CALCULATE (
+        SUM ( fact_dispatch_priority[est_intervention_cost_inr] ),
+        ALL ( fact_dispatch_priority ),
+        fact_dispatch_priority[dispatch_rank] <= CurrentRank,
+        fact_dispatch_priority[anomaly_type] <> "NORMAL"
+    )
+RETURN
+    IF ( CumCost <= Budget && MAX ( fact_dispatch_priority[anomaly_type] ) <> "NORMAL", 1, 0 )
+
+Projected Water Recovered (kL/day) =
+SUMX (
+    FILTER ( fact_dispatch_priority, [DMA Within Budget Flag] = 1 ),
+    fact_dispatch_priority[recoverable_kl_per_day]
+)
+
+Projected Annual Savings (INR Lakhs) =
+( [Projected Water Recovered (kL/day)] * 18.0 * 365 ) / 100000
+
+Projected Payback (Days) =
+DIVIDE (
+    SUMX ( FILTER ( fact_dispatch_priority, [DMA Within Budget Flag] = 1 ), fact_dispatch_priority[est_intervention_cost_inr] ),
+    [Projected Water Recovered (kL/day)] * 18.0,
+    BLANK ()
+)
+
+// ----------------------------------------------------------------------------
+// 08. Dynamic Titles & Conditional Formatting Colors
+// ----------------------------------------------------------------------------
+
+Executive Status Banner =
+"NRW at " & FORMAT ( [NRW %], "0.0%" ) &
+" | Active Alerts: " & [Active Critical or High DMAs] &
+" DMAs | Daily Ghost Loss: " & FORMAT ( [Daily Ghost Leak (MLD)], "0.00" ) & " MLD"
+
+NRW Status Color =
+SWITCH (
+    TRUE (),
+    [NRW %] >= 0.35, "#D94848",
+    [NRW %] >= 0.22, "#E08E1E",
+    "#15996D"
+)
+
+Audit Verdict Color =
+SWITCH (
+    SELECTEDVALUE ( fact_repairs[audit_verdict] ),
+    "VERIFIED_EFFECTIVE", "#15996D",
+    "PARTIAL_FIX", "#E08E1E",
+    "PHANTOM_OR_FAILED_FIX", "#D94848",
+    "PREVENTIVE_OK", "#3B6EA5",
+    "#64748B"
+)
+
+DMA Selected Subtitle =
+IF (
+    HASONEVALUE ( dim_dma[dma_name] ),
+    "Focused DMA: " & SELECTEDVALUE ( dim_dma[dma_name] ) &
+        " (" & SELECTEDVALUE ( dim_dma[primary_pipe_material] ) & ", " &
+        SELECTEDVALUE ( dim_dma[avg_pipe_age_yrs] ) & " yrs)",
+    "All 16 District Metered Areas — Indraprastha Jal Board"
+)

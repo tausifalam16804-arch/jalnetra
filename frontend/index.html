@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JalNetra — Smart Ghost-Water & Silent Leak Control Room</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Navigation Rail -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="24" height="24" fill="none">
+            <path d="M14 2.5C14 2.5 5.5 11.4 5.5 17.6C5.5 22.2 9.3 25.5 14 25.5C18.7 25.5 22.5 22.2 22.5 17.6C22.5 11.4 14 2.5 14 2.5Z" stroke="currentColor" stroke-width="2" fill="rgba(20,184,166,0.22)"/>
+            <path d="M9.5 17.5C11.2 15.2 13 15.2 14.2 17.5C15.4 19.8 17.1 19.8 18.6 17.5" stroke="#5EEAD4" stroke-width="1.9" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">JalNetra</div>
+          <div class="brand-sub">Ghost-Loss BI Control</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="main-nav">
+        <button class="nav-item active" data-page="overview">
+          <span class="nav-icon">◫</span><span>Water Balance</span>
+        </button>
+        <button class="nav-item" data-page="anomalies">
+          <span class="nav-icon">∿</span><span>Ghost-Leak Radar</span>
+        </button>
+        <button class="nav-item" data-page="complaints">
+          <span class="nav-icon">✉</span><span>Complaints AI</span>
+        </button>
+        <button class="nav-item" data-page="repairs">
+          <span class="nav-icon">⚑</span><span>Repair Audit & ROI</span>
+        </button>
+        <button class="nav-item" data-page="sqllab">
+          <span class="nav-icon">⌘</span><span>Live SQL Lab</span>
+        </button>
+        <button class="nav-item" data-page="copilot">
+          <span class="nav-icon">✦</span><span>DeepSeek & Power BI</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="engine-pill" id="open-ai-settings" title="Configure DeepSeek API key">
+          <span class="dot" id="ai-dot"></span>
+          <div class="engine-text">
+            <strong id="ai-mode-label">Local NLP Engine</strong>
+            <small id="ai-mode-sub">Click to link DeepSeek API</small>
+          </div>
+        </button>
+        <div class="meta-line">Indraprastha Jal Board · 16 DMAs</div>
+        <div class="meta-line" id="db-meta">SQLite 3.50 · 34,560 rows</div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main-area">
+      <header class="topbar">
+        <div>
+          <h1 id="page-title">Executive Water Balance</h1>
+          <p class="page-subtitle" id="page-subtitle">IWA Standard Non-Revenue Water separation — Real Physical vs Apparent Commercial Loss</p>
+        </div>
+        <div class="topbar-actions" id="zone-slicer-bar">
+          <span class="slicer-label">Zone Slicer:</span>
+          <button class="pill active" data-zone="ALL">All</button>
+          <button class="pill" data-zone="North">North</button>
+          <button class="pill" data-zone="South">South</button>
+          <button class="pill" data-zone="East">East</button>
+          <button class="pill" data-zone="West">West</button>
+        </div>
+      </header>
+
+      <main class="content" id="view-root">
+        <div class="loading-state">Loading live SQLite telemetry…</div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Slide-Over DMA Engineering Drawer -->
+  <div class="drawer-backdrop hidden" id="drawer-backdrop"></div>
+  <aside class="drawer hidden" id="dma-drawer" aria-label="DMA Deep Dive">
+    <div class="drawer-header">
+      <div>
+        <div class="badge-row" id="drawer-badges"></div>
+        <h2 id="drawer-title">DMA Deep-Dive</h2>
+        <p class="muted" id="drawer-subtitle"></p>
+      </div>
+      <button class="icon-btn" id="close-drawer" title="Close drawer">✕</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <!-- DeepSeek Settings Modal -->
+  <div class="modal-backdrop hidden" id="settings-backdrop">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h3>DeepSeek AI Integration</h3>
+          <p class="muted">Upgrade Hinglish complaint parsing, NL-to-SQL Copilot & Root-Cause briefs to live DeepSeek V3/R1.</p>
+        </div>
+        <button class="icon-btn" id="close-settings">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="info-banner" id="settings-status-banner">
+          Currently running <strong>Local NLP/SQL Engine</strong> — 100% functional offline with zero API cost.
+        </div>
+        <label class="field">
+          <span>DeepSeek API Key</span>
+          <input type="password" id="ds-api-key" placeholder="sk-... (leave blank to stay in Local Demo Mode)" autocomplete="off" />
+        </label>
+        <div class="grid-2">
+          <label class="field">
+            <span>Model</span>
+            <select id="ds-model">
+              <option value="deepseek-chat">deepseek-chat (V3 — Fast &amp; Recommended)</option>
+              <option value="deepseek-reasoner">deepseek-reasoner (R1 — Deep Reasoning)</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Base URL</span>
+            <input type="text" id="ds-base-url" value="https://api.deepseek.com" />
+          </label>
+        </div>
+        <label class="checkbox-row">
+          <input type="checkbox" id="ds-persist" />
+          <span>Save settings to local <code>.env</code> file</span>
+        </label>
+        <div class="modal-actions">
+          <button class="btn btn-secondary" id="ds-clear-btn">Use Local Mode</button>
+          <button class="btn btn-primary" id="ds-save-btn">Save Configuration</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Tooltip -->
+  <div class="chart-tooltip hidden" id="chart-tooltip"></div>
+  <!-- Toast -->
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="/static/charts.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

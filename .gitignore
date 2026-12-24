@@ -1,0 +1,23 @@
+# Secrets & local environment
+.env
+.env.local
+
+# Python caches & tests
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# SQLite temp WAL/SHM files (keep main jalnetra.db for instant demo)
+*.db-wal
+*.db-shm
+*.sqlite-journal
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

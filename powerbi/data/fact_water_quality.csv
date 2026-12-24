@@ -1,0 +1,209 @@
+﻿sample_id,dma_id,dma_name,city_zone,date_key,sampling_point,residual_chlorine_mg_l,turbidity_ntu,tds_mg_l,ph_level,coliform_detected,lab_status,min_pressure_bar,avg_pressure_bar,contamination_complaints,ingress_risk_level
+1,DMA-01,Azad Nagar Old,North,2026-09-29,Bada Kuan Chowk,0.49,1.16,272.0,7.32,0,SAFE,2.46,2.71,0,NORMAL
+2,DMA-01,Azad Nagar Old,North,2026-10-06,Bada Kuan Chowk,0.53,1.85,383.0,7.39,0,SAFE,2.44,2.73,0,NORMAL
+3,DMA-01,Azad Nagar Old,North,2026-10-13,Khasra Road Pullia,0.51,1.49,338.0,7.22,0,SAFE,2.46,2.73,0,NORMAL
+4,DMA-01,Azad Nagar Old,North,2026-10-20,Khasra Road Pullia,0.49,0.83,257.0,7.34,0,SAFE,2.47,2.72,0,NORMAL
+5,DMA-01,Azad Nagar Old,North,2026-10-27,Khasra Road Pullia,0.64,1.56,313.0,7.35,0,SAFE,2.48,2.73,0,NORMAL
+6,DMA-01,Azad Nagar Old,North,2026-11-03,Gali No 4 Hanuman Mandir,0.59,1.75,275.0,7.37,0,SAFE,2.53,2.73,0,NORMAL
+7,DMA-01,Azad Nagar Old,North,2026-11-10,Khasra Road Pullia,0.56,1.07,263.0,7.2,0,SAFE,2.5,2.71,0,NORMAL
+8,DMA-01,Azad Nagar Old,North,2026-11-17,Gali No 4 Hanuman Mandir,0.68,1.47,262.0,7.01,0,SAFE,2.23,2.48,0,NORMAL
+9,DMA-01,Azad Nagar Old,North,2026-11-24,Gali No 4 Hanuman Mandir,0.72,1.51,312.0,7.65,0,SAFE,2.14,2.43,0,NORMAL
+10,DMA-01,Azad Nagar Old,North,2026-12-01,Khasra Road Pullia,0.59,1.13,247.0,7.07,0,SAFE,2.11,2.37,0,NORMAL
+11,DMA-01,Azad Nagar Old,North,2026-12-08,Khasra Road Pullia,0.28,3.4,365.0,7.06,0,SAFE,2.07,2.32,0,NORMAL
+12,DMA-01,Azad Nagar Old,North,2026-12-15,Gali No 4 Hanuman Mandir,0.24,4.32,347.0,7.13,0,ADVISORY,2.05,2.26,0,HIGH_WATCH
+13,DMA-01,Azad Nagar Old,North,2026-12-22,Gali No 4 Hanuman Mandir,0.29,3.84,360.0,7.22,0,SAFE,1.96,2.19,0,NORMAL
+14,DMA-02,Shanti Colony,North,2026-09-29,B-Block Overhead Tank,0.61,1.77,255.0,7.59,0,SAFE,2.53,2.72,0,NORMAL
+15,DMA-02,Shanti Colony,North,2026-10-06,Shanti Park Gate-2,0.59,1.77,346.0,7.67,0,SAFE,2.54,2.76,0,NORMAL
+16,DMA-02,Shanti Colony,North,2026-10-13,Shanti Park Gate-2,0.55,1.36,275.0,7.39,0,SAFE,2.52,2.74,0,NORMAL
+17,DMA-02,Shanti Colony,North,2026-10-20,Shanti Park Gate-2,0.66,1.42,244.0,7.12,0,SAFE,1.9,2.19,0,NORMAL
+18,DMA-02,Shanti Colony,North,2026-10-27,Community Hall Lane,0.5,2.09,353.0,7.03,0,SAFE,1.93,2.2,0,NORMAL
+19,DMA-02,Shanti Colony,North,2026-11-03,Community Hall Lane,0.64,1.14,238.0,7.41,0,SAFE,1.91,2.19,0,NORMAL
+20,DMA-02,Shanti Colony,North,2026-11-10,B-Block Overhead Tank,0.71,2.08,219.0,7.43,0,SAFE,1.91,2.19,0,NORMAL
+21,DMA-02,Shanti Colony,North,2026-11-17,B-Block Overhead Tank,0.54,2.03,244.0,7.32,0,SAFE,2.55,2.74,0,NORMAL
+22,DMA-02,Shanti Colony,North,2026-11-24,B-Block Overhead Tank,0.68,1.4,331.0,7.27,0,SAFE,2.53,2.73,0,NORMAL
+23,DMA-02,Shanti Colony,North,2026-12-01,B-Block Overhead Tank,0.5,1.44,382.0,7.49,0,SAFE,2.55,2.74,0,NORMAL
+24,DMA-02,Shanti Colony,North,2026-12-08,Community Hall Lane,0.55,1.47,254.0,7.59,0,SAFE,2.48,2.74,0,NORMAL
+25,DMA-02,Shanti Colony,North,2026-12-15,Community Hall Lane,0.58,2.11,376.0,7.31,0,SAFE,2.54,2.76,0,NORMAL
+26,DMA-02,Shanti Colony,North,2026-12-22,B-Block Overhead Tank,0.54,1.95,369.0,7.11,0,SAFE,2.54,2.74,0,NORMAL
+27,DMA-03,Old Kotwali Bazaar,North,2026-09-29,Sarafa Bazaar Chauraha,0.52,1.51,269.0,7.63,0,SAFE,2.42,2.71,0,NORMAL
+28,DMA-03,Old Kotwali Bazaar,North,2026-10-06,Sarafa Bazaar Chauraha,0.68,2.29,283.0,7.05,0,SAFE,2.49,2.71,0,NORMAL
+29,DMA-03,Old Kotwali Bazaar,North,2026-10-13,Sarafa Bazaar Chauraha,0.6,1.09,382.0,7.02,0,SAFE,2.44,2.7,0,NORMAL
+30,DMA-03,Old Kotwali Bazaar,North,2026-10-20,Sarafa Bazaar Chauraha,0.52,1.76,257.0,7.23,0,SAFE,2.5,2.69,0,NORMAL
+31,DMA-03,Old Kotwali Bazaar,North,2026-10-27,Kotwali Thana Road,0.47,1.54,344.0,7.59,0,SAFE,2.47,2.69,0,NORMAL
+32,DMA-03,Old Kotwali Bazaar,North,2026-11-03,Sabzi Mandi West Gate,0.65,2.13,275.0,7.2,0,SAFE,2.49,2.71,0,NORMAL
+33,DMA-03,Old Kotwali Bazaar,North,2026-11-10,Sarafa Bazaar Chauraha,0.54,1.05,263.0,7.57,0,SAFE,2.2,2.41,0,NORMAL
+34,DMA-03,Old Kotwali Bazaar,North,2026-11-17,Sarafa Bazaar Chauraha,0.46,0.96,297.0,7.05,0,SAFE,2.05,2.3,0,NORMAL
+35,DMA-03,Old Kotwali Bazaar,North,2026-11-24,Sarafa Bazaar Chauraha,0.63,0.81,219.0,7.68,0,SAFE,1.95,2.22,0,NORMAL
+36,DMA-03,Old Kotwali Bazaar,North,2026-12-01,Sarafa Bazaar Chauraha,0.49,1.66,278.0,7.16,0,SAFE,1.97,2.13,0,NORMAL
+37,DMA-03,Old Kotwali Bazaar,North,2026-12-08,Sabzi Mandi West Gate,0.25,5.14,429.0,7.42,0,ADVISORY,1.85,2.05,0,HIGH_WATCH
+38,DMA-03,Old Kotwali Bazaar,North,2026-12-15,Kotwali Thana Road,0.24,4.07,404.0,7.21,0,ADVISORY,1.78,1.97,0,HIGH_WATCH
+39,DMA-03,Old Kotwali Bazaar,North,2026-12-22,Sabzi Mandi West Gate,0.22,4.31,455.0,7.35,0,ADVISORY,1.64,1.87,0,HIGH_WATCH
+40,DMA-04,Model Town West,North,2026-09-29,Model Town Club Road,0.64,1.22,228.0,7.62,0,SAFE,2.59,2.78,0,NORMAL
+41,DMA-04,Model Town West,North,2026-10-06,C-12 Corner Park,0.49,0.86,258.0,7.05,0,SAFE,2.55,2.79,0,NORMAL
+42,DMA-04,Model Town West,North,2026-10-13,Ring Road Service Lane,0.57,1.14,299.0,7.08,0,SAFE,2.55,2.78,0,NORMAL
+43,DMA-04,Model Town West,North,2026-10-20,Ring Road Service Lane,0.6,2.07,379.0,7.37,0,SAFE,2.53,2.79,0,NORMAL
+44,DMA-04,Model Town West,North,2026-10-27,Model Town Club Road,0.52,0.92,346.0,7.49,0,SAFE,2.59,2.79,0,NORMAL
+45,DMA-04,Model Town West,North,2026-11-03,C-12 Corner Park,0.55,1.45,237.0,7.44,0,SAFE,2.59,2.78,0,NORMAL
+46,DMA-04,Model Town West,North,2026-11-10,Ring Road Service Lane,0.58,1.19,376.0,7.46,0,SAFE,2.51,2.78,0,NORMAL
+47,DMA-04,Model Town West,North,2026-11-17,Model Town Club Road,0.62,1.73,300.0,7.32,0,SAFE,2.58,2.76,0,NORMAL
+48,DMA-04,Model Town West,North,2026-11-24,Ring Road Service Lane,0.55,1.05,218.0,7.58,0,SAFE,2.63,2.79,0,NORMAL
+49,DMA-04,Model Town West,North,2026-12-01,Ring Road Service Lane,0.54,1.45,294.0,7.17,0,SAFE,2.56,2.78,0,NORMAL
+50,DMA-04,Model Town West,North,2026-12-08,C-12 Corner Park,0.63,1.4,367.0,7.59,0,SAFE,2.55,2.77,0,NORMAL
+51,DMA-04,Model Town West,North,2026-12-15,Ring Road Service Lane,0.7,1.74,290.0,7.54,0,SAFE,2.58,2.77,0,NORMAL
+52,DMA-04,Model Town West,North,2026-12-22,Model Town Club Road,0.5,1.97,357.0,7.34,0,SAFE,2.53,2.79,0,NORMAL
+53,DMA-05,Rajeshwar Nagar,West,2026-09-29,Transformer Gali No 7,0.66,2.18,273.0,7.12,0,SAFE,2.49,2.69,0,NORMAL
+54,DMA-05,Rajeshwar Nagar,West,2026-10-06,Primary School Lane,0.71,0.97,225.0,7.05,0,SAFE,2.37,2.68,0,NORMAL
+55,DMA-05,Rajeshwar Nagar,West,2026-10-13,Transformer Gali No 7,0.57,1.92,316.0,7.68,0,SAFE,2.4,2.66,0,NORMAL
+56,DMA-05,Rajeshwar Nagar,West,2026-10-20,Rajeshwar Bus Stop,0.46,1.08,266.0,7.38,0,SAFE,2.48,2.67,0,NORMAL
+57,DMA-05,Rajeshwar Nagar,West,2026-10-27,Primary School Lane,0.68,1.59,283.0,7.31,0,SAFE,2.41,2.66,0,NORMAL
+58,DMA-05,Rajeshwar Nagar,West,2026-11-03,Rajeshwar Bus Stop,0.57,1.16,341.0,7.07,0,SAFE,2.01,2.27,0,NORMAL
+59,DMA-05,Rajeshwar Nagar,West,2026-11-10,Transformer Gali No 7,0.67,1.7,303.0,7.22,0,SAFE,2.0,2.26,0,NORMAL
+60,DMA-05,Rajeshwar Nagar,West,2026-11-17,Transformer Gali No 7,0.7,2.24,321.0,7.15,0,SAFE,1.98,2.27,0,NORMAL
+61,DMA-05,Rajeshwar Nagar,West,2026-11-24,Primary School Lane,0.46,1.68,241.0,7.51,0,SAFE,2.08,2.26,0,NORMAL
+62,DMA-05,Rajeshwar Nagar,West,2026-12-01,Transformer Gali No 7,0.68,1.34,311.0,7.13,0,SAFE,2.01,2.27,0,NORMAL
+63,DMA-05,Rajeshwar Nagar,West,2026-12-08,Rajeshwar Bus Stop,0.22,2.74,345.0,7.23,0,ADVISORY,2.04,2.28,0,HIGH_WATCH
+64,DMA-05,Rajeshwar Nagar,West,2026-12-15,Primary School Lane,0.24,3.61,295.0,7.31,0,ADVISORY,2.08,2.26,0,HIGH_WATCH
+65,DMA-05,Rajeshwar Nagar,West,2026-12-22,Primary School Lane,0.25,3.94,357.0,7.13,0,SAFE,2.04,2.26,0,NORMAL
+66,DMA-06,Green Park Extension,West,2026-09-29,D-Block Jogging Track,0.56,0.89,253.0,7.24,0,SAFE,2.49,2.72,0,NORMAL
+67,DMA-06,Green Park Extension,West,2026-10-06,Lotus Circle,0.67,1.12,361.0,7.07,0,SAFE,2.48,2.71,0,NORMAL
+68,DMA-06,Green Park Extension,West,2026-10-13,D-Block Jogging Track,0.54,0.99,238.0,7.12,0,SAFE,2.54,2.72,0,NORMAL
+69,DMA-06,Green Park Extension,West,2026-10-20,D-Block Jogging Track,0.56,1.51,229.0,7.59,0,SAFE,2.56,2.72,0,NORMAL
+70,DMA-06,Green Park Extension,West,2026-10-27,Green Park Nursery,0.47,2.22,363.0,7.17,0,SAFE,2.47,2.72,0,NORMAL
+71,DMA-06,Green Park Extension,West,2026-11-03,Lotus Circle,0.53,2.01,385.0,7.5,0,SAFE,2.48,2.7,0,NORMAL
+72,DMA-06,Green Park Extension,West,2026-11-10,D-Block Jogging Track,0.61,2.11,309.0,7.29,0,SAFE,2.48,2.72,0,NORMAL
+73,DMA-06,Green Park Extension,West,2026-11-17,Green Park Nursery,0.5,2.21,321.0,7.12,0,SAFE,2.5,2.72,0,NORMAL
+74,DMA-06,Green Park Extension,West,2026-11-24,Green Park Nursery,0.48,0.87,364.0,7.48,0,SAFE,2.51,2.72,0,NORMAL
+75,DMA-06,Green Park Extension,West,2026-12-01,Lotus Circle,0.5,1.41,384.0,7.51,0,SAFE,2.53,2.72,0,NORMAL
+76,DMA-06,Green Park Extension,West,2026-12-08,Lotus Circle,0.57,1.49,381.0,7.54,0,SAFE,2.48,2.7,0,NORMAL
+77,DMA-06,Green Park Extension,West,2026-12-15,D-Block Jogging Track,0.67,1.9,330.0,7.15,0,SAFE,2.44,2.71,0,NORMAL
+78,DMA-06,Green Park Extension,West,2026-12-22,D-Block Jogging Track,0.52,2.02,256.0,7.63,0,SAFE,2.44,2.7,0,NORMAL
+79,DMA-07,Industrial Belt Phase-2,East,2026-09-29,Godown Lane East,0.71,2.06,327.0,7.07,0,SAFE,2.41,2.65,0,NORMAL
+80,DMA-07,Industrial Belt Phase-2,East,2026-10-06,MIDC Plot 42 Corner,0.62,1.6,380.0,7.28,0,SAFE,2.44,2.64,0,NORMAL
+81,DMA-07,Industrial Belt Phase-2,East,2026-10-13,MIDC Plot 42 Corner,0.5,2.24,350.0,7.27,0,SAFE,2.43,2.65,0,NORMAL
+82,DMA-07,Industrial Belt Phase-2,East,2026-10-20,Transport Nagar Gate,0.71,1.82,270.0,7.27,0,SAFE,2.4,2.64,0,NORMAL
+83,DMA-07,Industrial Belt Phase-2,East,2026-10-27,MIDC Plot 42 Corner,0.54,2.2,227.0,7.14,0,SAFE,2.12,2.36,0,NORMAL
+84,DMA-07,Industrial Belt Phase-2,East,2026-11-03,MIDC Plot 42 Corner,0.49,1.15,289.0,7.12,0,SAFE,2.15,2.36,0,NORMAL
+85,DMA-07,Industrial Belt Phase-2,East,2026-11-10,Godown Lane East,0.63,2.27,290.0,7.2,0,SAFE,2.12,2.37,0,NORMAL
+86,DMA-07,Industrial Belt Phase-2,East,2026-11-17,MIDC Plot 42 Corner,0.52,1.53,335.0,7.21,0,SAFE,2.15,2.37,0,NORMAL
+87,DMA-07,Industrial Belt Phase-2,East,2026-11-24,Transport Nagar Gate,0.69,0.87,337.0,7.16,0,SAFE,2.21,2.38,0,NORMAL
+88,DMA-07,Industrial Belt Phase-2,East,2026-12-01,Transport Nagar Gate,0.6,0.89,291.0,7.37,0,SAFE,2.11,2.36,0,NORMAL
+89,DMA-07,Industrial Belt Phase-2,East,2026-12-08,Godown Lane East,0.65,1.26,263.0,7.24,0,SAFE,2.18,2.39,0,NORMAL
+90,DMA-07,Industrial Belt Phase-2,East,2026-12-15,MIDC Plot 42 Corner,0.66,1.98,372.0,7.39,0,SAFE,2.08,2.34,0,NORMAL
+91,DMA-07,Industrial Belt Phase-2,East,2026-12-22,MIDC Plot 42 Corner,0.61,2.08,313.0,7.3,0,SAFE,2.08,2.38,0,NORMAL
+92,DMA-08,Station Road Hub,East,2026-09-29,Railway Crossing South,0.54,1.32,311.0,7.33,0,SAFE,2.49,2.67,0,NORMAL
+93,DMA-08,Station Road Hub,East,2026-10-06,Auto Stand Road,0.48,1.79,283.0,7.14,0,SAFE,2.47,2.67,0,NORMAL
+94,DMA-08,Station Road Hub,East,2026-10-13,Railway Crossing South,0.58,1.01,291.0,7.64,0,SAFE,2.38,2.64,0,NORMAL
+95,DMA-08,Station Road Hub,East,2026-10-20,Hotel Plaza Lane,0.52,1.25,363.0,7.22,0,SAFE,2.49,2.67,0,NORMAL
+96,DMA-08,Station Road Hub,East,2026-10-27,Hotel Plaza Lane,0.61,0.83,309.0,7.02,0,SAFE,2.04,2.23,0,NORMAL
+97,DMA-08,Station Road Hub,East,2026-11-03,Auto Stand Road,0.62,1.42,323.0,7.06,0,SAFE,1.97,2.25,0,NORMAL
+98,DMA-08,Station Road Hub,East,2026-11-10,Railway Crossing South,0.46,1.65,359.0,7.19,0,SAFE,2.03,2.23,0,NORMAL
+99,DMA-08,Station Road Hub,East,2026-11-17,Railway Crossing South,0.58,1.39,224.0,7.23,0,SAFE,1.99,2.24,0,NORMAL
+100,DMA-08,Station Road Hub,East,2026-11-24,Hotel Plaza Lane,0.54,1.18,315.0,7.42,0,SAFE,2.02,2.23,0,NORMAL
+101,DMA-08,Station Road Hub,East,2026-12-01,Railway Crossing South,0.48,1.02,373.0,7.25,0,SAFE,2.21,2.43,0,NORMAL
+102,DMA-08,Station Road Hub,East,2026-12-08,Railway Crossing South,0.58,2.08,337.0,7.05,0,SAFE,2.2,2.43,0,NORMAL
+103,DMA-08,Station Road Hub,East,2026-12-15,Auto Stand Road,0.64,1.48,294.0,7.5,0,SAFE,2.21,2.42,0,NORMAL
+104,DMA-08,Station Road Hub,East,2026-12-22,Hotel Plaza Lane,0.5,2.09,232.0,7.27,0,SAFE,2.21,2.43,0,NORMAL
+105,DMA-09,Nehru Park,West,2026-09-29,Library Road,0.6,0.98,241.0,7.56,0,SAFE,2.45,2.69,0,NORMAL
+106,DMA-09,Nehru Park,West,2026-10-06,A-Block Market,0.48,0.86,380.0,7.23,0,SAFE,2.46,2.67,0,NORMAL
+107,DMA-09,Nehru Park,West,2026-10-13,A-Block Market,0.7,2.21,282.0,7.1,0,SAFE,2.48,2.69,0,NORMAL
+108,DMA-09,Nehru Park,West,2026-10-20,Library Road,0.55,2.06,234.0,7.12,0,SAFE,2.41,2.68,0,NORMAL
+109,DMA-09,Nehru Park,West,2026-10-27,A-Block Market,0.53,2.23,296.0,7.27,0,SAFE,2.47,2.67,0,NORMAL
+110,DMA-09,Nehru Park,West,2026-11-03,Library Road,0.56,1.54,371.0,7.62,0,SAFE,1.87,2.06,0,NORMAL
+111,DMA-09,Nehru Park,West,2026-11-10,A-Block Market,0.45,1.32,289.0,7.24,0,SAFE,1.81,2.07,0,NORMAL
+112,DMA-09,Nehru Park,West,2026-11-17,Library Road,0.55,1.19,300.0,7.64,0,SAFE,1.77,2.04,0,NORMAL
+113,DMA-09,Nehru Park,West,2026-11-24,Nehru Fountain Chowk,0.47,2.01,264.0,7.27,0,SAFE,2.4,2.68,0,NORMAL
+114,DMA-09,Nehru Park,West,2026-12-01,Library Road,0.48,1.64,222.0,7.25,0,SAFE,2.5,2.68,0,NORMAL
+115,DMA-09,Nehru Park,West,2026-12-08,A-Block Market,0.49,1.59,327.0,7.64,0,SAFE,2.51,2.69,0,NORMAL
+116,DMA-09,Nehru Park,West,2026-12-15,Nehru Fountain Chowk,0.47,1.56,213.0,7.4,0,SAFE,2.41,2.68,0,NORMAL
+117,DMA-09,Nehru Park,West,2026-12-22,Library Road,0.53,1.09,351.0,7.69,0,SAFE,2.45,2.68,0,NORMAL
+118,DMA-10,Lakshmi Market,West,2026-09-29,Bank Square,0.6,1.19,385.0,7.37,0,SAFE,2.4,2.67,0,NORMAL
+119,DMA-10,Lakshmi Market,West,2026-10-06,Cloth Market Rear,0.51,1.8,290.0,7.1,0,SAFE,2.43,2.64,0,NORMAL
+120,DMA-10,Lakshmi Market,West,2026-10-13,Lakshmi Temple Gali,0.61,1.74,219.0,7.41,0,SAFE,2.4,2.64,0,NORMAL
+121,DMA-10,Lakshmi Market,West,2026-10-20,Cloth Market Rear,0.67,0.9,321.0,7.22,0,SAFE,2.42,2.65,0,NORMAL
+122,DMA-10,Lakshmi Market,West,2026-10-27,Cloth Market Rear,0.48,0.96,339.0,7.12,0,SAFE,2.45,2.65,0,NORMAL
+123,DMA-10,Lakshmi Market,West,2026-11-03,Lakshmi Temple Gali,0.69,1.25,298.0,7.62,0,SAFE,2.41,2.64,0,NORMAL
+124,DMA-10,Lakshmi Market,West,2026-11-10,Bank Square,0.53,1.54,282.0,7.48,0,SAFE,2.07,2.33,0,NORMAL
+125,DMA-10,Lakshmi Market,West,2026-11-17,Lakshmi Temple Gali,0.68,2.1,280.0,7.38,0,SAFE,2.04,2.33,0,NORMAL
+126,DMA-10,Lakshmi Market,West,2026-11-24,Cloth Market Rear,0.53,1.47,266.0,7.11,0,SAFE,2.13,2.33,0,NORMAL
+127,DMA-10,Lakshmi Market,West,2026-12-01,Lakshmi Temple Gali,0.5,1.23,298.0,7.65,0,SAFE,2.14,2.33,0,NORMAL
+128,DMA-10,Lakshmi Market,West,2026-12-08,Cloth Market Rear,0.5,1.47,303.0,7.19,0,SAFE,2.08,2.34,0,NORMAL
+129,DMA-10,Lakshmi Market,West,2026-12-15,Bank Square,0.54,0.97,237.0,7.13,0,SAFE,2.13,2.32,0,NORMAL
+130,DMA-10,Lakshmi Market,West,2026-12-22,Bank Square,0.57,2.21,327.0,7.5,0,SAFE,2.15,2.34,0,NORMAL
+131,DMA-11,Gomti Vihar Sector-9,East,2026-09-29,Nala Bridge Approach,0.45,1.22,384.0,7.32,0,SAFE,2.39,2.6,0,NORMAL
+132,DMA-11,Gomti Vihar Sector-9,East,2026-10-06,Nala Bridge Approach,0.49,1.14,277.0,7.63,0,SAFE,2.32,2.61,0,NORMAL
+133,DMA-11,Gomti Vihar Sector-9,East,2026-10-13,Anganwadi Lane,0.66,2.13,312.0,7.02,0,SAFE,2.42,2.62,0,NORMAL
+134,DMA-11,Gomti Vihar Sector-9,East,2026-10-20,Nala Bridge Approach,0.72,1.44,298.0,7.65,0,SAFE,2.4,2.61,0,NORMAL
+135,DMA-11,Gomti Vihar Sector-9,East,2026-10-27,Anganwadi Lane,0.49,1.7,257.0,7.23,0,SAFE,2.42,2.62,0,NORMAL
+136,DMA-11,Gomti Vihar Sector-9,East,2026-11-03,Anganwadi Lane,0.62,0.85,307.0,7.61,0,SAFE,2.39,2.63,0,NORMAL
+137,DMA-11,Gomti Vihar Sector-9,East,2026-11-10,Sector-9 Water Tank,0.5,1.22,301.0,7.57,0,SAFE,2.44,2.6,0,NORMAL
+138,DMA-11,Gomti Vihar Sector-9,East,2026-11-17,Nala Bridge Approach,0.55,1.36,257.0,7.62,0,SAFE,2.43,2.62,0,NORMAL
+139,DMA-11,Gomti Vihar Sector-9,East,2026-11-24,Nala Bridge Approach,0.57,1.35,305.0,7.63,0,SAFE,1.7,1.93,0,NORMAL
+140,DMA-11,Gomti Vihar Sector-9,East,2026-12-01,Nala Bridge Approach,0.16,6.58,516.0,7.17,0,UNSAFE,1.52,1.71,0,HIGH_WATCH
+141,DMA-11,Gomti Vihar Sector-9,East,2026-12-08,Anganwadi Lane,0.08,8.25,609.0,7.33,1,UNSAFE,1.25,1.46,0,CRITICAL_INGRESS_RISK
+142,DMA-11,Gomti Vihar Sector-9,East,2026-12-15,Sector-9 Water Tank,0.17,5.67,577.0,7.49,1,UNSAFE,0.98,1.22,0,CRITICAL_INGRESS_RISK
+143,DMA-11,Gomti Vihar Sector-9,East,2026-12-22,Anganwadi Lane,0.08,8.27,470.0,7.3,1,UNSAFE,0.78,0.99,1,CRITICAL_INGRESS_RISK
+144,DMA-12,Subhash Enclave,East,2026-09-29,E-Block Park,0.6,0.86,356.0,7.18,0,SAFE,2.42,2.67,0,NORMAL
+145,DMA-12,Subhash Enclave,East,2026-10-06,Subhash Chowk,0.46,1.34,356.0,7.49,0,SAFE,2.45,2.69,0,NORMAL
+146,DMA-12,Subhash Enclave,East,2026-10-13,Clinic Wali Gali,0.68,1.76,322.0,7.34,0,SAFE,2.52,2.68,0,NORMAL
+147,DMA-12,Subhash Enclave,East,2026-10-20,E-Block Park,0.65,0.87,354.0,7.03,0,SAFE,2.49,2.68,0,NORMAL
+148,DMA-12,Subhash Enclave,East,2026-10-27,Clinic Wali Gali,0.66,1.58,234.0,7.52,0,SAFE,2.46,2.68,0,NORMAL
+149,DMA-12,Subhash Enclave,East,2026-11-03,E-Block Park,0.52,1.18,335.0,7.02,0,SAFE,2.4,2.67,0,NORMAL
+150,DMA-12,Subhash Enclave,East,2026-11-10,Subhash Chowk,0.58,1.73,367.0,7.24,0,SAFE,2.38,2.67,0,NORMAL
+151,DMA-12,Subhash Enclave,East,2026-11-17,Clinic Wali Gali,0.61,1.15,376.0,7.41,0,SAFE,2.41,2.69,0,NORMAL
+152,DMA-12,Subhash Enclave,East,2026-11-24,Subhash Chowk,0.6,1.27,333.0,7.04,0,SAFE,2.45,2.68,0,NORMAL
+153,DMA-12,Subhash Enclave,East,2026-12-01,E-Block Park,0.6,2.28,329.0,7.65,0,SAFE,2.45,2.67,0,NORMAL
+154,DMA-12,Subhash Enclave,East,2026-12-08,Subhash Chowk,0.68,1.01,366.0,7.66,0,SAFE,2.46,2.69,0,NORMAL
+155,DMA-12,Subhash Enclave,East,2026-12-15,E-Block Park,0.69,1.5,316.0,7.09,0,SAFE,2.4,2.68,0,NORMAL
+156,DMA-12,Subhash Enclave,East,2026-12-22,E-Block Park,0.69,1.91,323.0,7.04,0,SAFE,2.41,2.66,0,NORMAL
+157,DMA-13,Bhimtal Colony,South,2026-09-29,Bhimtal Talab Road,0.68,0.97,275.0,7.43,0,SAFE,2.33,2.6,0,NORMAL
+158,DMA-13,Bhimtal Colony,South,2026-10-06,Post Office Gali,0.48,1.11,260.0,7.68,0,SAFE,2.45,2.62,0,NORMAL
+159,DMA-13,Bhimtal Colony,South,2026-10-13,Bhimtal Talab Road,0.52,1.71,367.0,7.35,0,SAFE,2.35,2.62,0,NORMAL
+160,DMA-13,Bhimtal Colony,South,2026-10-20,Pump House No 3,0.51,1.12,258.0,7.5,0,SAFE,2.33,2.59,0,NORMAL
+161,DMA-13,Bhimtal Colony,South,2026-10-27,Pump House No 3,0.7,0.84,266.0,7.44,0,SAFE,1.99,2.27,0,NORMAL
+162,DMA-13,Bhimtal Colony,South,2026-11-03,Bhimtal Talab Road,0.49,1.52,378.0,7.63,0,SAFE,2.04,2.25,0,NORMAL
+163,DMA-13,Bhimtal Colony,South,2026-11-10,Bhimtal Talab Road,0.56,1.83,349.0,7.4,0,SAFE,2.07,2.29,0,NORMAL
+164,DMA-13,Bhimtal Colony,South,2026-11-17,Bhimtal Talab Road,0.61,1.22,213.0,7.59,0,SAFE,2.04,2.27,0,NORMAL
+165,DMA-13,Bhimtal Colony,South,2026-11-24,Pump House No 3,0.49,1.93,316.0,7.02,0,SAFE,2.07,2.29,0,NORMAL
+166,DMA-13,Bhimtal Colony,South,2026-12-01,Post Office Gali,0.54,1.55,213.0,7.36,0,SAFE,2.04,2.26,0,NORMAL
+167,DMA-13,Bhimtal Colony,South,2026-12-08,Bhimtal Talab Road,0.62,1.43,230.0,7.62,0,SAFE,2.05,2.28,0,NORMAL
+168,DMA-13,Bhimtal Colony,South,2026-12-15,Post Office Gali,0.46,1.84,326.0,7.4,0,SAFE,2.07,2.26,0,NORMAL
+169,DMA-13,Bhimtal Colony,South,2026-12-22,Pump House No 3,0.49,1.96,389.0,7.65,0,SAFE,2.07,2.27,0,NORMAL
+170,DMA-14,Kaveri Enclave East,South,2026-09-29,Metro Feeder Stop,0.52,1.17,262.0,7.45,0,SAFE,2.51,2.71,0,NORMAL
+171,DMA-14,Kaveri Enclave East,South,2026-10-06,Metro Feeder Stop,0.72,0.87,220.0,7.64,0,SAFE,2.5,2.7,0,NORMAL
+172,DMA-14,Kaveri Enclave East,South,2026-10-13,Kaveri Tower Main Gate,0.61,2.12,311.0,7.32,0,SAFE,2.5,2.71,0,NORMAL
+173,DMA-14,Kaveri Enclave East,South,2026-10-20,Metro Feeder Stop,0.63,1.72,379.0,7.56,0,SAFE,2.41,2.68,0,NORMAL
+174,DMA-14,Kaveri Enclave East,South,2026-10-27,Metro Feeder Stop,0.65,1.64,293.0,7.6,0,SAFE,2.45,2.71,0,NORMAL
+175,DMA-14,Kaveri Enclave East,South,2026-11-03,East Boulevard,0.62,1.9,378.0,7.67,0,SAFE,2.47,2.72,0,NORMAL
+176,DMA-14,Kaveri Enclave East,South,2026-11-10,Metro Feeder Stop,0.5,2.16,242.0,7.67,0,SAFE,2.49,2.7,0,NORMAL
+177,DMA-14,Kaveri Enclave East,South,2026-11-17,Kaveri Tower Main Gate,0.64,1.66,351.0,7.23,0,SAFE,2.48,2.7,0,NORMAL
+178,DMA-14,Kaveri Enclave East,South,2026-11-24,Metro Feeder Stop,0.58,1.15,300.0,7.32,0,SAFE,2.45,2.68,0,NORMAL
+179,DMA-14,Kaveri Enclave East,South,2026-12-01,East Boulevard,0.51,1.85,383.0,7.06,0,SAFE,2.45,2.72,0,NORMAL
+180,DMA-14,Kaveri Enclave East,South,2026-12-08,Metro Feeder Stop,0.68,1.25,270.0,7.12,0,SAFE,2.56,2.76,0,NORMAL
+181,DMA-14,Kaveri Enclave East,South,2026-12-15,Metro Feeder Stop,0.66,1.61,316.0,7.47,0,SAFE,2.56,2.77,0,NORMAL
+182,DMA-14,Kaveri Enclave East,South,2026-12-22,Metro Feeder Stop,0.58,1.48,368.0,7.14,0,SAFE,2.52,2.75,0,NORMAL
+183,DMA-15,Vivek Vihar Heights,South,2026-09-29,Tower-C Lane,0.63,1.01,321.0,7.55,0,SAFE,2.56,2.78,0,NORMAL
+184,DMA-15,Vivek Vihar Heights,South,2026-10-06,Tower-C Lane,0.48,1.86,320.0,7.27,0,SAFE,2.56,2.77,0,NORMAL
+185,DMA-15,Vivek Vihar Heights,South,2026-10-13,Heights Club House,0.72,2.22,281.0,7.37,0,SAFE,2.58,2.79,0,NORMAL
+186,DMA-15,Vivek Vihar Heights,South,2026-10-20,Heights Club House,0.63,1.64,274.0,7.33,0,SAFE,2.59,2.77,0,NORMAL
+187,DMA-15,Vivek Vihar Heights,South,2026-10-27,Heights Club House,0.52,2.21,313.0,7.21,0,SAFE,2.55,2.78,0,NORMAL
+188,DMA-15,Vivek Vihar Heights,South,2026-11-03,Solar Pump Yard,0.64,2.28,334.0,7.38,0,SAFE,2.51,2.79,0,NORMAL
+189,DMA-15,Vivek Vihar Heights,South,2026-11-10,Solar Pump Yard,0.49,1.91,219.0,7.7,0,SAFE,2.55,2.78,0,NORMAL
+190,DMA-15,Vivek Vihar Heights,South,2026-11-17,Tower-C Lane,0.59,2.14,236.0,7.26,0,SAFE,2.5,2.79,0,NORMAL
+191,DMA-15,Vivek Vihar Heights,South,2026-11-24,Heights Club House,0.57,0.98,295.0,7.59,0,SAFE,2.59,2.79,0,NORMAL
+192,DMA-15,Vivek Vihar Heights,South,2026-12-01,Solar Pump Yard,0.71,1.85,224.0,7.7,0,SAFE,2.51,2.78,0,NORMAL
+193,DMA-15,Vivek Vihar Heights,South,2026-12-08,Solar Pump Yard,0.67,2.21,213.0,7.21,0,SAFE,2.51,2.77,0,NORMAL
+194,DMA-15,Vivek Vihar Heights,South,2026-12-15,Solar Pump Yard,0.53,0.96,294.0,7.65,0,SAFE,2.51,2.77,0,NORMAL
+195,DMA-15,Vivek Vihar Heights,South,2026-12-22,Heights Club House,0.68,1.48,293.0,7.53,0,SAFE,2.6,2.78,0,NORMAL
+196,DMA-16,Sarojini Layout,South,2026-09-29,School Bus Bay,0.55,1.99,383.0,7.27,0,SAFE,2.45,2.73,0,NORMAL
+197,DMA-16,Sarojini Layout,South,2026-10-06,Phase-1 Crossing,0.55,1.08,238.0,7.28,0,SAFE,2.53,2.73,0,NORMAL
+198,DMA-16,Sarojini Layout,South,2026-10-13,Phase-1 Crossing,0.68,1.06,252.0,7.65,0,SAFE,2.52,2.74,0,NORMAL
+199,DMA-16,Sarojini Layout,South,2026-10-20,School Bus Bay,0.47,1.71,275.0,7.41,0,SAFE,2.55,2.72,0,NORMAL
+200,DMA-16,Sarojini Layout,South,2026-10-27,School Bus Bay,0.66,1.48,242.0,7.02,0,SAFE,2.51,2.72,0,NORMAL
+201,DMA-16,Sarojini Layout,South,2026-11-03,Phase-1 Crossing,0.67,1.38,253.0,7.32,0,SAFE,2.52,2.73,0,NORMAL
+202,DMA-16,Sarojini Layout,South,2026-11-10,Phase-1 Crossing,0.6,1.88,258.0,7.23,0,SAFE,2.53,2.72,0,NORMAL
+203,DMA-16,Sarojini Layout,South,2026-11-17,School Bus Bay,0.54,2.15,314.0,7.09,0,SAFE,2.51,2.74,0,NORMAL
+204,DMA-16,Sarojini Layout,South,2026-11-24,Phase-1 Crossing,0.51,0.89,329.0,7.64,0,SAFE,2.47,2.73,0,NORMAL
+205,DMA-16,Sarojini Layout,South,2026-12-01,School Bus Bay,0.62,1.24,259.0,7.13,0,SAFE,2.52,2.72,0,NORMAL
+206,DMA-16,Sarojini Layout,South,2026-12-08,Sarojini Park South,0.59,1.86,325.0,7.45,0,SAFE,2.53,2.73,0,NORMAL
+207,DMA-16,Sarojini Layout,South,2026-12-15,Sarojini Park South,0.5,1.02,356.0,7.18,0,SAFE,2.46,2.73,0,NORMAL
+208,DMA-16,Sarojini Layout,South,2026-12-22,Phase-1 Crossing,0.51,2.17,324.0,7.07,0,SAFE,2.55,2.73,0,NORMAL

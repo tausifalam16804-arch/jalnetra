@@ -1,0 +1,17 @@
+﻿dma_id,dma_name,ward_number,city_zone,latitude,longitude,elevation_m,population_served,total_connections,domestic_pct,commercial_pct,primary_pipe_material,network_length_km,avg_pipe_age_yrs,target_nrw_pct,baseline_mnf_lph,avg_repair_cost_inr,water_prod_cost_per_kl,retail_tariff_per_kl,ward_engineer,grid_row,grid_col
+DMA-01,Azad Nagar Old,12,North,28.698,77.181,219.4,24500,4900,84.0,16.0,CI,18.4,38,18.0,12800.0,145000.0,18.0,27.0,R. K. Sharma,1,1
+DMA-02,Shanti Colony,8,North,28.702,77.204,221.0,19800,4100,88.0,12.0,DI,14.2,16,15.0,9800.0,118000.0,18.0,26.0,Priya Verma,1,2
+DMA-03,Old Kotwali Bazaar,3,North,28.691,77.226,216.8,31200,6200,58.0,42.0,CI,24.6,48,20.0,16800.0,210000.0,19.0,31.0,Arvind Mishra,1,3
+DMA-04,Model Town West,15,North,28.705,77.248,223.5,17600,3600,90.0,10.0,HDPE,12.8,7,14.0,8600.0,95000.0,17.5,26.0,Neha Kulkarni,1,4
+DMA-05,Rajeshwar Nagar,21,West,28.675,77.172,214.2,23400,4650,79.0,21.0,AC,17.9,31,18.0,12200.0,165000.0,18.0,28.0,Sandeep Yadav,2,1
+DMA-06,Green Park Extension,19,West,28.678,77.198,218.0,16200,3400,85.0,15.0,HDPE,11.4,9,14.0,8100.0,92000.0,17.5,27.0,Kavita Joshi,2,2
+DMA-07,Industrial Belt Phase-2,27,East,28.669,77.232,212.6,18900,3100,28.0,72.0,DI,21.5,22,16.0,14200.0,138000.0,18.5,36.0,Manoj Tiwari,2,3
+DMA-08,Station Road Hub,24,East,28.674,77.256,213.8,26800,5100,62.0,38.0,CI,19.6,35,19.0,14400.0,172000.0,18.5,30.0,Deepak Chauhan,2,4
+DMA-09,Nehru Park,31,West,28.651,77.176,215.5,21400,4300,86.0,14.0,DI,15.7,18,15.0,10800.0,125000.0,18.0,27.0,Anita Deshmukh,3,1
+DMA-10,Lakshmi Market,33,West,28.649,77.202,213.1,22900,4550,68.0,32.0,PVC,16.3,24,17.0,11800.0,142000.0,18.0,29.0,Vikram Rawat,3,2
+DMA-11,Gomti Vihar Sector-9,36,East,28.645,77.229,210.4,29400,5850,82.0,18.0,CI,22.8,41,19.0,15600.0,195000.0,19.0,28.0,Sunil Pandey,3,3
+DMA-12,Subhash Enclave,38,East,28.652,77.259,214.9,20600,4150,81.0,19.0,PVC,15.1,20,16.0,10400.0,128000.0,18.0,27.5,Meenakshi Nair,3,4
+DMA-13,Bhimtal Colony,42,South,28.624,77.182,209.7,21800,4400,87.0,13.0,AC,16.9,33,18.0,11500.0,152000.0,18.0,26.5,Harish Gautam,4,1
+DMA-14,Kaveri Enclave East,45,South,28.621,77.208,217.2,19200,3850,83.0,17.0,DI,14.8,14,15.0,9900.0,110000.0,17.5,27.5,Ritu Malhotra,4,2
+DMA-15,Vivek Vihar Heights,48,South,28.626,77.234,224.1,18100,3700,91.0,9.0,HDPE,12.2,5,13.0,8800.0,88000.0,17.5,27.0,Amitabh Sinha,4,3
+DMA-16,Sarojini Layout,50,South,28.619,77.258,219.8,16900,3450,89.0,11.0,DI,13.0,11,14.0,8400.0,98000.0,17.5,26.5,Pooja Bhatt,4,4
